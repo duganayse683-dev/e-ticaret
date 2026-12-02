@@ -507,3 +507,154 @@ body {
     justify-content: space-between;
   }
 }
+.site-footer {
+  background-color: #efefef;
+  color: #181818;
+  font-family: 'Inter', sans-serif;
+  padding: 90px 10% 35px;
+  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: 80px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 40px;
+  align-items: start;
+}
+
+/* Sol Menü Grupları */
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 55px;
+}
+
+.footer-label {
+  display: block;
+  font-size: 10px;
+  font-weight: 500;
+  color: #9e9e9e;
+  letter-spacing: 0.5px;
+  margin-bottom: 18px;
+}
+
+.footer-group ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-group li {
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.7;
+  color: #555;
+}
+
+.footer-group a {
+  text-decoration: none;
+  color: #555;
+  transition: color 0.2s;
+}
+
+.footer-group a:hover {
+  color: #111;
+}
+
+.slash {
+  color: #bcbcbc;
+  margin-left: 4px;
+}
+
+/* Orta Büyük Tipografi ve Logo */
+.brand-display {
+  display: flex;
+  flex-direction: column;
+  line-height: 0.85;
+  margin-top: 10px;
+}
+
+.brand-top-row {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.footer-logo {
+  position: relative;
+  z-index: 2;
+  margin-right: -12px;
+}
+
+.faded-vr {
+  font-size: 64px;
+  font-weight: 900;
+  color: #e2e2e2;
+  letter-spacing: -2px;
+  user-select: none;
+}
+
+.brand-mid-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.bold-xiv, .bold-qr {
+  font-size: 64px;
+  font-weight: 900;
+  color: #181818;
+  letter-spacing: -2.5px;
+}
+
+.nfc-note {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 11px;
+  color: #888;
+  margin-top: 8px;
+}
+
+.long-slash {
+  font-size: 38px;
+  font-weight: 200;
+  color: #c5c5c5;
+  transform: rotate(12deg);
+  display: inline-block;
+}
+
+/* En Alt Telif Satırı */
+.footer-bottom {
+  display: flex;
+  justify-content: center;
+  gap: 180px;
+  font-size: 10px;
+  color: #9e9e9e;
+  margin-top: 100px;
+}
+
+.footer-bottom a {
+  text-decoration: none;
+  color: #9e9e9e;
+}
+
+/* Mobil Uyum */
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .bold-xiv, .bold-qr, .faded-vr {
+    font-size: 48px;
+  }
+
+  .footer-bottom {
+    justify-content: space-between;
+    gap: 20px;
+  }
+}
