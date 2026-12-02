@@ -1,11 +1,277 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XIV Moda Koleksiyonu</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div>a</div>
+
+  <!-- Üst Menü (Navbar) -->
+  <header class="navbar">
+    <div class="nav-left">
+      <button class="hamburger-btn" aria-label="Menü">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Collections</a>
+        <a href="#">New</a>
+      </nav>
+    </div>
+
+    <!-- Ortadaki Logo -->
+    <div class="logo">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
+        <path d="M11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19V3Z" fill="#E0E0E0"/>
+        <path d="M13 5L21 13L13 21V5Z" fill="#111111"/>
+      </svg>
+    </div>
+
+    <!-- Sağ Üst İkonlar ve Kapsül Sepet -->
+    <div class="nav-right">
+      <button class="circle-btn" aria-label="Favoriler">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+        </svg>
+      </button>
+
+      <div class="cart-pill">
+        <span class="cart-text">Cart</span>
+        <span class="cart-icon-circle">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+        </span>
+      </div>
+
+      <button class="circle-btn" aria-label="Profil">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+          <circle cx="12" cy="7" r="4"></circle>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Kategori ve Arama -->
+  <section class="search-section">
+    <ul class="categories">
+      <li>MEN</li>
+      <li>WOMEN</li>
+      <li>KIDS</li>
+    </ul>
+    <div class="search-box">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+      <input type="text" placeholder="Search">
+    </div>
+  </section>
+
+  <!-- Hero Bölümü -->
+  <section class="hero">
+    <div class="hero-left">
+      <div class="hero-title-group">
+        <h1>NEW<br>COLLECTION</h1>
+        <p>Summer<br>2024</p>
+      </div>
+      
+      <div class="hero-controls">
+        <a href="#shop" class="shop-btn">
+          <span>Go To Shop</span>
+          <span>⟶</span>
+        </a>
+        <div class="arrow-group">
+          <button class="square-arrow">‹</button>
+          <button class="square-arrow">›</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-images">
+      <div class="hero-img-card">
+        <img src="https://picsum.photos/id/64/600/800" alt="Model 1">
+      </div>
+      <div class="hero-img-card">
+        <img src="https://picsum.photos/id/91/600/800" alt="Model 2">
+      </div>
+    </div>
+  </section>
+
+  <!-- Haftanın Yeni Ürünleri -->
+  <section class="products-section" id="shop">
+    <div class="section-header">
+      <h2>NEW<br>THIS WEEK <sup>(50)</sup></h2>
+      <a href="#" class="see-all">See All</a>
+    </div>
+
+    <div class="product-grid-4">
+      <div class="product-card">
+        <div class="img-box">
+          <img src="https://picsum.photos/id/1025/500/600" alt="T-Shirt">
+          <button class="add-btn">+</button>
+        </div>
+        <div class="meta-row">
+          <span class="category-tag">V-Neck T-Shirt</span>
+        </div>
+        <div class="product-info">
+          <h3>Embroidered Seersucker Shirt</h3>
+          <span>$99</span>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="img-box">
+          <img src="https://picsum.photos/id/1062/500/600" alt="T-Shirt">
+          <button class="add-btn">+</button>
+        </div>
+        <div class="meta-row">
+          <span class="category-tag">Cotton T-Shirt</span>
+          <span class="color-swatch white"></span>
+          <span class="variant-count">+5</span>
+        </div>
+        <div class="product-info">
+          <h3>Basic Slim Fit T-Shirt</h3>
+          <span>$99</span>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="img-box">
+          <img src="https://picsum.photos/id/338/500/600" alt="T-Shirt">
+          <button class="add-btn">+</button>
+        </div>
+        <div class="meta-row">
+          <span class="category-tag">Henley T-Shirt</span>
+          <span class="color-swatch beige"></span>
+          <span class="variant-count">+3</span>
+        </div>
+        <div class="product-info">
+          <h3>Blurred Print T-Shirt</h3>
+          <span>$99</span>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="img-box">
+          <img src="https://picsum.photos/id/449/500/600" alt="T-Shirt">
+          <button class="add-btn">+</button>
+        </div>
+        <div class="meta-row">
+          <span class="category-tag">Crewneck T-Shirt</span>
+          <span class="color-swatch cream"></span>
+          <span class="variant-count">+2</span>
+        </div>
+        <div class="product-info">
+          <h3>Full Sleeve Zipper</h3>
+          <span>$99</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-arrows">
+      <button class="square-arrow">‹</button>
+      <button class="square-arrow">›</button>
+    </div>
+  </section>
+
+  <!-- XIV COLLECTIONS 23-24 BÖLÜMÜ -->
+  <section class="xiv-collections-section">
+    <div class="xiv-header-row">
+      <div class="xiv-main-title">
+        <h2>XIV<br>COLLECTIONS<br>23-24</h2>
+      </div>
+      <div class="xiv-sort-filter">
+        <span>Filters(+)</span>
+        <span>Sorts(-) <br><small>Less to more<br>More to Less</small></span>
+      </div>
+    </div>
+
+    <div class="xiv-filter-tabs">
+      <a href="#" class="active">(ALL)</a>
+      <a href="#">Men</a>
+      <a href="#">Women</a>
+      <a href="#">KID</a>
+    </div>
+
+    <div class="product-grid-3">
+      <div class="product-card">
+        <div class="img-box coll-img">
+          <img src="https://picsum.photos/id/1011/500/700" alt="Collection 1">
+          <button class="add-btn">+</button>
+        </div>
+        <div class="meta-row">
+          <span class="category-tag">Cotton T-Shirt</span>
+        </div>
+        <div class="product-info">
+          <h3>Basic Heavy Weight T-Shirt</h3>
+          <span>$199</span>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="img-box coll-img">
+          <img src="https://picsum.photos/id/1027/500/700" alt="Collection 2">
+          <button class="add-btn">+</button>
+        </div>
+        <div class="meta-row">
+          <span class="category-tag">Cotton Jeans</span>
+          <span class="color-swatch beige"></span>
+          <span class="variant-count">+6</span>
+        </div>
+        <div class="product-info">
+          <h3>Soft Wash Straight Fit Jeans</h3>
+          <span>$199</span>
+        </div>
+      </div>
+
+      <div class="product-card highlighted-card">
+        <div class="img-box coll-img">
+          <img src="https://picsum.photos/id/1069/500/700" alt="Collection 3">
+          <button class="add-btn">+</button>
+        </div>
+        <div class="meta-row">
+          <span class="category-tag">Cotton T-Shirt</span>
+          <span class="color-swatch white"></span>
+          <span class="variant-count">+6</span>
+        </div>
+        <div class="product-info">
+          <h3>Basic Heavy Weight T-Shirt</h3>
+          <span>$199</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="more-btn-container">
+      <button class="more-btn">More <span>⌄</span></button>
+    </div>
+  </section>
+
+  <!-- OUR APPROACH TO FASHION DESIGN -->
+  <section class="approach-section">
+    <h2 class="approach-title">OUR APPROACH TO FASHION DESIGN</h2>
+    <p class="approach-text">
+      at elegant vogue, we blend creativity with craftsmanship to create<br>
+      fashion that transcends trends and stands the test of time each<br>
+      design is meticulously crafted, ensuring the highest quelity<br>
+      exquisite finish
+    </p>
+
+    <div class="lifestyle-grid">
+      <div class="life-card"><img src="https://picsum.photos/id/319/400/500" alt="Style 1"></div>
+      <div class="life-card"><img src="https://picsum.photos/id/334/400/500" alt="Style 2"></div>
+      <div class="life-card"><img src="https://picsum.photos/id/450/400/500" alt="Style 3"></div>
+      <div class="life-card"><img src="https://picsum.photos/id/559/400/500" alt="Style 4"></div>
+    </div>
+  </section>
+
 </body>
 </html>
